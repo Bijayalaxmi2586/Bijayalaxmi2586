@@ -108,8 +108,7 @@ Tech Stack: Python, Scikit-learn, Pandas, Flask
 ## 🌐 Connect With Me
 
 📧 Email: [bijayalaxmirout019@gmail.com](mailto:bijayalaxmirout019@gmail.com)
-💼 LinkedIn: https://www.linkedin.com
-💻 GitHub: https://github.com/bijayalaxmi-rout
+💼 LinkedIn: https://www.linkedin.com/in/bijayalaxmi2001/
 
 ---
 
