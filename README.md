@@ -1,11 +1,3 @@
-## Hello, I'm Bijayalaxmi! 👋
-
-Passionate about building intelligent systems using Machine Learning,
-Deep Learning, and Generative AI. I enjoy developing LLM-powered
-applications, RAG pipelines, and AI agents that solve real-world problems.
-
-
-
 <h1 align="center">Hi 👋, I'm Bijayalaxmi Rout</h1>
 <h3 align="center">Data Scientist | AI / ML Engineer | Generative AI Engineer</h3>
 
